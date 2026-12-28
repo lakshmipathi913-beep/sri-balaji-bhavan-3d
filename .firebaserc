@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "jittery-bolt-g4flp",
+    "production": "jittery-bolt-g4flp"
+  }
+}

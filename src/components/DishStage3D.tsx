@@ -373,14 +373,14 @@ const ChutneyMesh: React.FC = () => (
 const AddonProp3D: React.FC<{ addon: AddonItem; index: number }> = ({ addon, index }) => {
   const ref = useRef<THREE.Group>(null);
   const positions: [number, number, number][] = [
-    [-1.42, 0.1, 0.82],
-    [1.42, 0.1, 0.82],
-    [-1.45, 0.1, -0.78],
-    [1.45, 0.1, -0.78],
-    [0, 0.1, 1.38],
-    [-0.95, 0.1, 1.25],
-    [0.95, 0.1, 1.25],
-    [0, 0.1, -1.35],
+    [-1.12, 0.1, 0.72],
+    [1.12, 0.1, 0.72],
+    [-1.15, 0.1, -0.68],
+    [1.15, 0.1, -0.68],
+    [0, 0.1, 1.18],
+    [-0.8, 0.1, 1.05],
+    [0.8, 0.1, 1.05],
+    [0, 0.1, -1.16],
   ];
   const targetPos = positions[index % positions.length];
 
@@ -491,7 +491,7 @@ export const DishStage3D: React.FC<DishStage3DProps> = ({
         <Canvas
           shadows
           dpr={[1, 2]}
-          camera={{ position: compact ? [0, 2.7, 3.8] : [0, 2.9, 4.35], fov: 38 }}
+          camera={{ position: compact ? [0, 2.8, 4.1] : [0, 3.05, 4.7], fov: 38 }}
           gl={{ antialias: true, alpha: true }}
         >
           <ambientLight intensity={0.78} color="#fff7ec" />
