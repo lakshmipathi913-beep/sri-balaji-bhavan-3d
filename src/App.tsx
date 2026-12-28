@@ -302,7 +302,7 @@ export function App() {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
           >
-            <div className="brand-mark">SB</div>
+            <img src="/logo.png" alt="Sri Balaji Bhavan logo" className="brand-logo" />
             <div>
               <div className="brand-title">Sri Balaji Bhavan</div>
               <div className="brand-sub">
@@ -755,9 +755,12 @@ export function App() {
 
       <footer className="site-footer">
         <div className="container footer-inner">
-          <div>
-            <strong style={{ color: 'var(--ink)' }}>Sri Balaji Bhavan</strong> • Pure Veg •{' '}
-            {RESTAURANT_ADDRESS}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <img src="/logo.png" alt="Sri Balaji Bhavan logo" className="footer-logo" />
+            <span>
+              <strong style={{ color: 'var(--ink)' }}>Sri Balaji Bhavan</strong> • Pure Veg •{' '}
+              {RESTAURANT_ADDRESS}
+            </span>
           </div>
           <div>
             Phone: <a href={`tel:+${WA_NUMBER}`}>{PHONE_DISPLAY}</a> • Daily 6 AM – 10 PM

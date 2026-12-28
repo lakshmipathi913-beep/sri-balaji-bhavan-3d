@@ -103,6 +103,25 @@ a {
   text-align: left;
 }
 
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1.5px solid #c9972c;
+  box-shadow: 0 6px 16px rgba(17, 105, 50, 0.25);
+  flex-shrink: 0;
+}
+
+.footer-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1px solid #c9972c;
+  flex-shrink: 0;
+}
+
 .brand-mark {
   width: 42px;
   height: 42px;

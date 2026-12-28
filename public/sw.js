@@ -1,8 +1,9 @@
-const CACHE_NAME = 'sbb-3d-v2';
+const CACHE_NAME = 'sbb-3d-v3';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/logo.png',
   '/icon-192.png',
   '/icon-512.png',
   '/images/dosa.jpg',
