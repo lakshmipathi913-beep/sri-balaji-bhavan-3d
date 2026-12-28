@@ -1,0 +1,14 @@
+{
+  "name": "Sri Balaji Bhavan — Pure Veg",
+  "short_name": "Balaji Bhavan",
+  "description": "Order pure vegetarian South Indian tiffins, dosas, pongal & filter coffee from Bazaar Street, Renigunta - 517520 with interactive 3D plate customization.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf7f2",
+  "theme_color": "#167c3b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
