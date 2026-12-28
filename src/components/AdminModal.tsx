@@ -106,6 +106,10 @@ export const AdminModal: React.FC<AdminModalProps> = ({
               <option value="dosas">Dosas</option>
               <option value="tiffins">Tiffins</option>
               <option value="pongal">Pongal</option>
+              <option value="meals">Meals &amp; Thalis</option>
+              <option value="rice">Rice Specials</option>
+              <option value="breads">Breads</option>
+              <option value="friedrice">Fried Rice</option>
               <option value="drinks">Drinks</option>
               <option value="chutneys">Chutneys</option>
             </select>

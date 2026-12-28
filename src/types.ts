@@ -1,6 +1,16 @@
 export type ServiceMode = 'takeaway' | 'dinein' | 'delivery';
 
-export type CategoryId = 'all' | 'dosas' | 'tiffins' | 'pongal' | 'drinks' | 'chutneys';
+export type CategoryId =
+  | 'all'
+  | 'dosas'
+  | 'tiffins'
+  | 'pongal'
+  | 'meals'
+  | 'rice'
+  | 'breads'
+  | 'friedrice'
+  | 'drinks'
+  | 'chutneys';
 
 export type PortionId = 'single' | 'combo' | 'family';
 

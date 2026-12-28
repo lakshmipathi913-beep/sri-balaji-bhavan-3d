@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sbb-3d-v1';
+const CACHE_NAME = 'sbb-3d-v2';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -10,7 +10,19 @@ const STATIC_ASSETS = [
   '/images/vada.jpg',
   '/images/pongal.jpg',
   '/images/coffee.jpg',
-  '/images/chutney.jpg'
+  '/images/chutney.jpg',
+  '/images/veg-pulav.png',
+  '/images/veg-biryani.png',
+  '/images/pulihora.png',
+  '/images/curd-rice.png',
+  '/images/andhra-meals.png',
+  '/images/maharashtra-thali.png',
+  '/images/chapathi.png',
+  '/images/parota.png',
+  '/images/veg-fried-rice.png',
+  '/images/gobi-fried-rice.png',
+  '/images/mixed-fried-rice.png',
+  '/images/mushroom-fried-rice.png'
 ];
 
 self.addEventListener('install', (event) => {

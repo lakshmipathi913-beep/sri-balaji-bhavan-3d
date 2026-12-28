@@ -728,7 +728,7 @@ export function App() {
                       href="/downloads/sri-balaji-bhavan.apk"
                       download="Sri-Balaji-Bhavan-3D.apk"
                     >
-                      <Download size={16} /> Download Android APK (4.2 MB)
+                      <Download size={16} /> Download Android APK
                     </a>
                     {installPrompt && (
                       <button type="button" className="btn btn-dark" onClick={handleInstallPWA}>
