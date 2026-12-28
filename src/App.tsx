@@ -722,15 +722,24 @@ export function App() {
                     Install Sri Balaji Bhavan right on your Android or iPhone home screen for instant
                     offline menu access, 3D plate preview, and one-tap WhatsApp ordering.
                   </p>
-                  {installPrompt ? (
-                    <button type="button" className="btn btn-dark" onClick={handleInstallPWA}>
-                      <Download size={16} /> Install App Now
-                    </button>
-                  ) : (
-                    <p style={{ fontSize: 13, color: 'var(--muted)' }}>
-                      On Chrome or Safari, tap <strong>Share / Menu → Add to Home Screen</strong>.
-                    </p>
-                  )}
+                  <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 8 }}>
+                    <a
+                      className="btn btn-primary"
+                      href="/downloads/sri-balaji-bhavan.apk"
+                      download="Sri-Balaji-Bhavan-3D.apk"
+                    >
+                      <Download size={16} /> Download Android APK (4.2 MB)
+                    </a>
+                    {installPrompt && (
+                      <button type="button" className="btn btn-dark" onClick={handleInstallPWA}>
+                        <Download size={16} /> Install Web App
+                      </button>
+                    )}
+                  </div>
+                  <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10 }}>
+                    On iPhone Safari or Chrome, you can also tap{' '}
+                    <strong>Share / Menu → Add to Home Screen</strong>.
+                  </p>
                   <hr style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '20px 0' }} />
                   <h3>Owner Tools</h3>
                   <p>Update dish prices, add daily specials, or change delivery charges live.</p>

@@ -10,6 +10,12 @@ const port = Number(process.env.PORT) || 8080;
 const host = process.env.K_SERVICE ? '0.0.0.0' : '127.0.0.1';
 const distDir = path.join(__dirname, 'dist');
 
+app.get('/downloads/sri-balaji-bhavan.apk', (_req, res) => {
+  res.setHeader('Content-Type', 'application/vnd.android.package-archive');
+  res.setHeader('Content-Disposition', 'attachment; filename="Sri-Balaji-Bhavan-3D.apk"');
+  res.sendFile(path.join(distDir, 'downloads', 'sri-balaji-bhavan.apk'));
+});
+
 app.use(express.static(distDir, { maxAge: '1h', index: false }));
 
 app.get('/healthz', (_req, res) => {
